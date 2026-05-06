@@ -423,9 +423,3 @@ Always consult a qualified radiologist or oncologist for any medical decisions.
 This project is licensed under the MIT License.
 
 ---
-
-<p align="center">
-  Made for B.Tech Final Year Project 2025 — Dept. of CSE (AI & ML)
-  <br/>
-  ⚠️ For research and educational purposes only
-</p>
